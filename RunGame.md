@@ -7,4 +7,4 @@ The function uses Thread to regulate the Move operation.
 The moveRobots function moves all robots in the shortest path toward the fruit
 
 **Fields **
-Scenario = The basis of the game - the graph of robots and fruits.
+Scenario = The basis of the game - the graph, robots and fruits.

@@ -3,7 +3,7 @@ The Scenario is a graph representation class, fruits and robots.
 This class builds a graph from the JSON representation and puts the robots and fruits into the graph
 
 **Functions**
-One builder from INT of the game's scenarios.
+One constructor from INT of the game's scenarios.
 This constructor uses a function from Game_Algo that places the robots next to the fruit to gain points in the first steps of the robot.
 
 **Fields**

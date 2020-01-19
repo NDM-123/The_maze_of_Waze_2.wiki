@@ -1,4 +1,4 @@
-**Preview **
+### Preview
 This is an algorithm class, the whole logical part of the game is that class.
 
 Functions__
